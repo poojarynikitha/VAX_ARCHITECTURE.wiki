@@ -7,4 +7,4 @@
 * Additionally, one of the registers serves as the stack pointer, while condition codes similar to those found in PowerPC architecture are also present.
 * The extension provided 4.3 gigabytes of virtual address space.
 * VAX-11/780 was the first implementation of the VAX-11 architecture. 
-* 
+* **Extreme Orthogonality:** In VAX architecture, operands can be specified independently of the opcode, allowing various addressing modes to be combined with any instruction.
